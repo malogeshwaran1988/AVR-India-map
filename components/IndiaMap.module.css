@@ -1,0 +1,148 @@
+/* Map Container */
+.mapContainer {
+  position: relative;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* Marker Position */
+.marker {
+  position: absolute;
+  cursor: pointer;
+  z-index: 5;
+  transform: translate(-50%, -50%);
+}
+
+/* Glow Effect on Hover */
+.glow {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: rgba(0, 207, 255, 0.12);
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Main Circle Marker */
+.circle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #00cfff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+/* Inner Dot */
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+/* Tooltip Styles */
+.tooltip {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 15px;
+  display: inline-block;
+  min-width: 140px;
+  max-width: 320px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  z-index: 20;
+  white-space: normal;
+  word-wrap: break-word;
+}
+
+/* Tooltip Line 1 - Capacity */
+.tooltipCapacity {
+  color: #00cfff;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+/* Tooltip Line 2 - Plants */
+.tooltipPlants {
+  color: #334155;
+  font-size: 13px;
+  line-height: 18px;
+  margin-bottom: 6px;
+}
+
+/* Tooltip Line 3 - State */
+.tooltipState {
+  color: #94a3b8;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .tooltip {
+    min-width: 120px;
+    max-width: 280px;
+    padding: 12px 14px;
+    font-size: 12px;
+    margin-bottom: 12px;
+  }
+
+  .tooltipCapacity {
+    font-size: 18px;
+  }
+
+  .tooltipPlants {
+    font-size: 12px;
+  }
+
+  .tooltipState {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 640px) {
+  .circle {
+    width: 16px;
+    height: 16px;
+  }
+
+  .dot {
+    width: 8px;
+    height: 8px;
+  }
+
+  .glow {
+    width: 40px;
+    height: 40px;
+  }
+
+  .tooltip {
+    min-width: 110px;
+    max-width: 240px;
+    padding: 10px 12px;
+  }
+
+  .tooltipCapacity {
+    font-size: 16px;
+    margin-bottom: 4px;
+  }
+
+  .tooltipPlants {
+    font-size: 11px;
+    line-height: 16px;
+    margin-bottom: 4px;
+  }
+}
